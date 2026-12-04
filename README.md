@@ -1,33 +1,41 @@
 # Olá, eu sou Gutierrez 👋
 
-Tenho interesse em **Engenharia de Dados, BI, Dashboards e Big Data na borda**. Gosto de explorar maneiras de transformar dados de diferentes fontes em informações que apoiem decisões.
+**Organizador de processos com tecnologia** | Engenharia de Dados, BI, *Edge Big Data* e Desenvolvimento de Software Enxuto.
 
-## 📊 Dados e analytics
+Transformo dados dispersos em ERPs e rotinas operacionais descentralizadas em informação confiável e aplicações leves que apoiam a tomada de decisão no dia a dia.
 
-Meus estudos abrangem diferentes bancos de dados e SGBDs, passando pela coleta e pelo tratamento dos dados até a construção de indicadores e visualizações:
+## 📊 Engenharia de Dados, BI & Edge Big Data
 
-- Integração e transformação de dados com **ETL/ELT**
-- Conversão de dados de bancos para **Parquet**, com manipulação usando **DuckDB**
-- Organização dos dados com a **arquitetura medalhão**
-- Identificação e projeção de **KPIs, gráficos e dashboards**
+Construção de pipelines analíticos portáteis e de baixo custo computacional, da extração em bancos transacionais até a entrega de indicadores:
 
-## 💻 Desenvolvimento de software
+- **Integração e ETL/ELT multi-SGBD:** Extração e tratamento de dados a partir de **Oracle, SQL Server, PostgreSQL, Firebird e SQLite** com Python (**SQLAlchemy, Pandas e PyArrow**).
+- **Analytics na borda (*Edge Big Data*):** Conversão de bases transacionais para **Apache Parquet** e processamento OLAP local de alta performance com **DuckDB**.
+- **Modelagem e visualização:** Estruturação de dados em **arquitetura medalhão** (Bronze, Silver, Gold), definição de KPIs, relatórios automatizados e dashboards operacionais/executivos.
 
-Busco melhorar processos por meio de soluções de software. Analiso o processo e o problema para propor e desenvolver aplicações específicas, adequadas à necessidade identificada.
+## 💻 Desenvolvimento de Software & Processos
 
-## 🔌 Computação de borda e eletrônica
+Foco em resolver problemas reais de operação com software simples, modular e adequado ao tamanho da necessidade — sem complexidade desnecessária:
 
-Estou estudando o uso de **Raspberry Pi com sensores e modulos**, utilizando **CircuitPython**, e explorando projetos relacionados à computação de borda.
+- **Sistemas web operacionais:** Aplicações voltadas para controle de pedidos, entregas, caixa e fluxos administrativos utilizando **Python (Flask), SQLite/PostgreSQL e JavaScript/HTML/CSS**.
+- **Automação e utilitários:** Ferramentas desktop, scripts de integração e automação comercial em **C# (.NET)** e **Python**.
+- **IA local e recuperação de informação:** Experimentos e pipelines locais de **RAG** e embeddings com **Ollama** para indexação e consulta de documentação técnica.
 
-## 🛠️ Tecnologias e interesses
+## 🔌 Computação de Borda & Telemetria
 
-- **Linguagens e plataformas:** Python, .NET e CircuitPython
-- **Principais bancos de dados:** SQLite, PostgreSQL, SQL Server e Firebird
-- **Dados analíticos:** Parquet e DuckDB
-- **Eletrônica:** Raspberry Pi e Arduino
+Desenvolvimento de protótipos embarcados voltados para coleta autônoma de dados em campo e integração local:
 
-🤝 Tenho interesse em colaborar em projetos de dados, Python ou .NET.
+- **Microcontroladores e SBCs:** Projetos com **Raspberry Pi (Pico/RP2040 e 3 B+)** e **Arduino** utilizando **CircuitPython** e **MicroPython**.
+- **Captura e armazenamento local:** Leitura de sensores ambientais e registro offline de telemetria para sincronização e análise posterior.
 
-## 📫 Contato
+## 🛠️ Tecnologias Principais
 
-[gutierrez.asd@hotmail.com](mailto:gutierrez.asd@hotmail.com)
+- **Linguagens:** Python, SQL, C# (.NET), JavaScript, CircuitPython / MicroPython
+- **Bancos de Dados & OLAP:** Oracle, PostgreSQL, SQL Server, Firebird, SQLite, DuckDB, Apache Parquet
+- **Dados, Web & IA Local:** Pandas, PyArrow, SQLAlchemy, Flask, Ollama
+- **Hardware & Borda:** Raspberry Pi (Pico / 3 B+), Arduino
+
+## 🤝 Colaboração & Contato
+
+Aberto a conversas e projetos envolvendo **engenharia de dados para PMEs, integração de ERPs, automação de processos com Python/.NET e computação de borda**.
+
+- **E-mail:** [gutierrez.asd@hotmail.com](mailto:gutierrez.asd@hotmail.com)
