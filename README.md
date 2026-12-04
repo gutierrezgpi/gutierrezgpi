@@ -4,7 +4,7 @@
 
 Meu foco é destravar operações reais conectando sistemas legados, pipelines analíticos locais e aplicações leves — priorizando simplicidade arquitetural, baixo custo computacional e entrega rápida.
 
-
+> 🌐 **Portfólio e projetos:** [gutierrezgpi.github.io](https://gutierrezgpi.github.io)
 
 ## 📊 Engenharia de Dados & Edge Big Data
 
