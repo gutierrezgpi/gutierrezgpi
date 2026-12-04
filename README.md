@@ -1,41 +1,43 @@
 # Olá, eu sou Gutierrez 👋
 
-**Organizador de processos com tecnologia** | Engenharia de Dados, BI, *Edge Big Data* e Desenvolvimento de Software Enxuto.
+**Organizador de processos com tecnologia** | Engenharia de Dados, *Edge Big Data*, BI e Software Enxuto.
 
-Transformo dados dispersos em ERPs e rotinas operacionais descentralizadas em informação confiável e aplicações leves que apoiam a tomada de decisão no dia a dia.
+Meu foco é destravar operações reais conectando sistemas legados, pipelines analíticos locais e aplicações leves — priorizando simplicidade arquitetural, baixo custo computacional e entrega rápida.
 
-## 📊 Engenharia de Dados, BI & Edge Big Data
 
-Construção de pipelines analíticos portáteis e de baixo custo computacional, da extração em bancos transacionais até a entrega de indicadores:
 
-- **Integração e ETL/ELT multi-SGBD:** Extração e tratamento de dados a partir de **Oracle, SQL Server, PostgreSQL, Firebird e SQLite** com Python (**SQLAlchemy, Pandas e PyArrow**).
-- **Analytics na borda (*Edge Big Data*):** Conversão de bases transacionais para **Apache Parquet** e processamento OLAP local de alta performance com **DuckDB**.
-- **Modelagem e visualização:** Estruturação de dados em **arquitetura medalhão** (Bronze, Silver, Gold), definição de KPIs, relatórios automatizados e dashboards operacionais/executivos.
+## 📊 Engenharia de Dados & Edge Big Data
 
-## 💻 Desenvolvimento de Software & Processos
+Arquiteturas analíticas portáteis pensadas para extrair inteligência de bancos transacionais sem comprometer a operação (OLTP):
 
-Foco em resolver problemas reais de operação com software simples, modular e adequado ao tamanho da necessidade — sem complexidade desnecessária:
+- **Extração multi-SGBD:** Pipelines de ingestão e tratamento em Python (**SQLAlchemy, Pandas, PyArrow**) conectados a **Oracle, SQL Server, PostgreSQL, Firebird e SQLite**.
+- **OLAP local de alta performance:** Conversão de tabelas transacionais para **Apache Parquet** e consultas analíticas rápidas com **DuckDB**.
+- **Modelagem & BI:** Estruturação em **arquitetura medalhão** (Bronze, Silver, Gold), consolidação de KPIs e construção de dashboards operacionais e gerenciais.
 
-- **Sistemas web operacionais:** Aplicações voltadas para controle de pedidos, entregas, caixa e fluxos administrativos utilizando **Python (Flask), SQLite/PostgreSQL e JavaScript/HTML/CSS**.
-- **Automação e utilitários:** Ferramentas desktop, scripts de integração e automação comercial em **C# (.NET)** e **Python**.
-- **IA local e recuperação de informação:** Experimentos e pipelines locais de **RAG** e embeddings com **Ollama** para indexação e consulta de documentação técnica.
+## 💻 Desenvolvimento de Software & IA Local
+
+Construção de ferramentas sob medida para problemas específicos de fluxo e gestão, fugindo de abstrações pesadas quando uma solução direta resolve melhor:
+
+- **Aplicações web enxutas:** Sistemas operacionais (pedidos, entregas, caixa e rotinas internas) com **Python (Flask), SQLite/PostgreSQL e HTML/CSS/JavaScript puro**.
+- **Automação e utilitários:** Scripts de integração, rotinas fiscais/comerciais e ferramentas desktop em **C# (.NET)** e **Python**.
+- **IA & RAG local:** Pipelines de embeddings e recuperação de informação rodando localmente via **Ollama** para indexação de notas e documentação técnica.
 
 ## 🔌 Computação de Borda & Telemetria
 
-Desenvolvimento de protótipos embarcados voltados para coleta autônoma de dados em campo e integração local:
+Prototipação de hardware para captura de dados físicos e operação autônoma fora da nuvem:
 
-- **Microcontroladores e SBCs:** Projetos com **Raspberry Pi (Pico/RP2040 e 3 B+)** e **Arduino** utilizando **CircuitPython** e **MicroPython**.
-- **Captura e armazenamento local:** Leitura de sensores ambientais e registro offline de telemetria para sincronização e análise posterior.
+- **Sistemas embarcados:** Desenvolvimento com **Raspberry Pi (Pico/RP2040 e 3 B+)**, **ESP** e **Arduino** utilizando **CircuitPython** e **MicroPython**.
+- **Coleta offline:** Leitura de sensores ambientais e armazenamento local para sincronização e análise posterior.
 
-## 🛠️ Tecnologias Principais
+## 🛠️ Stack Principal
 
 - **Linguagens:** Python, SQL, C# (.NET), JavaScript, CircuitPython / MicroPython
-- **Bancos de Dados & OLAP:** Oracle, PostgreSQL, SQL Server, Firebird, SQLite, DuckDB, Apache Parquet
-- **Dados, Web & IA Local:** Pandas, PyArrow, SQLAlchemy, Flask, Ollama
-- **Hardware & Borda:** Raspberry Pi (Pico / 3 B+), Arduino
+- **Dados & Armazenamento:** DuckDB, Apache Parquet, Oracle, PostgreSQL, SQL Server, Firebird, SQLite
+- **Bibliotecas & Ferramentas:** Pandas, PyArrow, SQLAlchemy, Flask, Ollama
+- **Hardware:** Raspberry Pi (Pico / 3 B+), Arduino, ESP
 
-## 🤝 Colaboração & Contato
+## 🤝 Vamos conversar
 
-Aberto a conversas e projetos envolvendo **engenharia de dados para PMEs, integração de ERPs, automação de processos com Python/.NET e computação de borda**.
+Interessado em trocar ideias sobre **arquitetura de dados para PMEs, integração com ERPs legados, software leve ou projetos de inovação e computação de borda**.
 
 - **E-mail:** [gutierrez.asd@hotmail.com](mailto:gutierrez.asd@hotmail.com)
