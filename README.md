@@ -29,6 +29,19 @@ Prototipação de hardware para captura de dados físicos e operação autônoma
 - **Sistemas embarcados:** Desenvolvimento com **Raspberry Pi (Pico/RP2040 e 3 B+)**, **ESP** e **Arduino** utilizando **CircuitPython** e **MicroPython**.
 - **Coleta offline:** Leitura de sensores ambientais e armazenamento local para sincronização e análise posterior.
 
+## 📁 Projetos em destaque
+
+Os mesmos do [portfólio](https://gutierrezgpi.github.io/#projetos):
+
+| Projeto | O que é | Código |
+| --- | --- | --- |
+| **Toolkit Edge Big Data Multi-ERP** | Extração incremental de ERPs (Oracle, SQL Server, Firebird, PostgreSQL) para Parquet e DuckDB em arquitetura medalhão | em preparação para publicação |
+| **Gestão Operacional de Pedidos, Entregas e Caixa** | Sistema web enxuto em Flask para pedidos, expedição e fechamento diário | descrito no portfólio |
+| **Indexador Local de Documentação (RAG)** | Busca semântica em notas Markdown com embeddings locais via Ollama | descrito no portfólio |
+| **Datalogger Ambiental Offline** | Raspberry Pi Pico com BMP280, DHT22, LDR, OLED e gravação em cartão SD | [Datalogger](https://github.com/gutierrezgpi/Datalogger) |
+
+Base de testes do hardware: [Raspberry-Pi-Tests](https://github.com/gutierrezgpi/Raspberry-Pi-Tests) (sensores, SD, OLED, serial e HID no Pico).
+
 ## 🛠️ Stack Principal
 
 - **Linguagens:** Python, SQL, C# (.NET), JavaScript, CircuitPython / MicroPython
@@ -41,3 +54,4 @@ Prototipação de hardware para captura de dados físicos e operação autônoma
 Interessado em trocar ideias sobre **arquitetura de dados para PMEs, integração com ERPs legados, software leve ou projetos de inovação e computação de borda**.
 
 - **E-mail:** [gutierrez.asd@hotmail.com](mailto:gutierrez.asd@hotmail.com)
+- **LinkedIn:** [gutierrez-goncalves](https://www.linkedin.com/in/gutierrez-goncalves)
